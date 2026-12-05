@@ -1,0 +1,37 @@
+/* Token komponen io.schoola · Studio Kreasi */
+:root {
+  --background: var(--rt-page);
+  --foreground: var(--rt-text);
+  --card: var(--rt-surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --primary: var(--rt-action-bg);
+  --primary-foreground: var(--rt-action-text);
+  --secondary: var(--rt-surface-muted);
+  --secondary-foreground: var(--rt-text);
+  --muted: var(--rt-surface-muted);
+  --muted-foreground: var(--rt-text-muted);
+  --meta: var(--rt-text-muted);
+  --accent: var(--rt-selected-bg);
+  --accent-foreground: var(--rt-selected-text);
+  --destructive: var(--rt-danger-action-bg);
+  --destructive-foreground: var(--rt-danger-action-text);
+  --border: var(--rt-divider);
+  --input: var(--rt-control-border);
+  --ring: var(--rt-focus-ring);
+  --radius: 0.5rem;
+  --text-small: 13px;
+  --space-unit: 4px;
+  --sidebar-width: 240px;
+  --rail-width: 272px;
+  --shadow-soft: 0 2px 8px rgb(36 38 50 / 6%);
+  --shadow-float: 0 8px 32px rgb(36 38 50 / 14%);
+  --z-world: 0;
+  --z-hud: 20;
+  --z-sidebar: 30;
+  --z-dialog: 70;
+  --z-toast: 100;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}

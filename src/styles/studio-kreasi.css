@@ -1,0 +1,58 @@
+/*
+ * io.schoola · Studio Kreasi · Tema terang
+ * Impor file ini satu kali di entry point React. Pakai token --rt-* pada
+ * komponen. Contoh untuk tombol utama:
+ *   color: var(--rt-action-text);
+ *   background-color: var(--rt-action-bg);
+ * Untuk label objek 3D gunakan latar opak, teks dan tepi --rt-hotspot-border.
+ */
+:root {
+  /* Identitas */
+  --rt-grape: #653483;
+  --rt-lime: #C7E66B;
+  --rt-blush: #F8E1EB;
+
+  /* Latar, teks dan garis */
+  --rt-page: #FBF9F6;
+  --rt-surface: #FFFFFF;
+  --rt-surface-muted: #F3F0F2;
+  --rt-text: #242632;
+  --rt-text-muted: #5D5865;
+  --rt-divider: #DED9E0;       /* Pemisah dekoratif */
+  --rt-control-border: #837B89; /* Batas input pada latar terang */
+
+  /* Aksi utama, misalnya Masuk kelas atau Simpan tata ruang */
+  --rt-action-bg: var(--rt-grape);
+  --rt-action-text: var(--rt-surface);
+  --rt-action-hover: #552A71;
+  --rt-action-pressed: #45205E;
+  --rt-link: var(--rt-grape);
+  --rt-focus-ring: var(--rt-grape);
+  --rt-focus-halo: var(--rt-surface); /* Lapisan terang di antara ring dan tombol */
+  --rt-disabled-bg: #EAE6EB;
+  --rt-disabled-text: #625C68;
+
+  /* Objek yang dapat disentuh di kelas, misalnya Jelajahi globe */
+  --rt-hotspot-bg: var(--rt-lime);
+  --rt-hotspot-text: var(--rt-text);
+  --rt-hotspot-border: var(--rt-text);
+  --rt-hotspot-hover: #BBDC56;
+  --rt-hotspot-pressed: #AECD47;
+
+  /* Pilihan aktif pada materi, tab dan baris tabel */
+  --rt-selected-bg: var(--rt-blush);
+  --rt-selected-text: var(--rt-grape);
+  --rt-selected-indicator: var(--rt-grape); /* Centang atau garis penanda */
+
+  /* Status: gunakan tiap pasangan dengan ikon dan label */
+  --rt-success-bg: #E4F4EA;
+  --rt-success-text: #216044;
+  --rt-info-bg: #E4F1FC;
+  --rt-info-text: #1C5379;
+  --rt-warning-bg: #FFF0CA;
+  --rt-warning-text: #774300;
+  --rt-danger-bg: #FCE8EC;
+  --rt-danger-text: #9D3449;
+  --rt-danger-action-bg: var(--rt-danger-text);
+  --rt-danger-action-text: var(--rt-surface);
+}

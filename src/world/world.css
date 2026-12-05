@@ -1,0 +1,234 @@
+.learning-world {
+  width: 100%;
+  color: var(--rt-text);
+  isolation: isolate;
+}
+.world-surface {
+  width: 100%;
+  aspect-ratio: 760 / 310;
+  position: relative;
+  overflow: hidden;
+  background: #c5e7d7;
+  container-type: inline-size;
+}
+.world-landscape {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  user-select: none;
+  pointer-events: none;
+}
+.world-avatar {
+  position: absolute;
+  width: 6.9%;
+  transform: translate(-50%, -91%);
+  pointer-events: none;
+  line-height: 0;
+  filter: drop-shadow(0 1px 0 #ffffff59);
+}
+.world-avatar svg {
+  width: 100%;
+  height: auto;
+}
+.world-avatar.walking svg {
+  animation: world-steps 0.23s ease-in-out infinite alternate;
+}
+@keyframes world-steps {
+  to {
+    transform: translateY(-2.5px) rotate(-3deg);
+  }
+}
+.world-marker {
+  --marker-color: #a75d3b;
+  --marker-bg: #fce5d5;
+  position: absolute;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(3px, 0.7cqw, 6px);
+  transform: translate(-50%, -8%);
+  border: 1px solid #ffffff;
+  background: var(--rt-surface);
+  color: var(--foreground);
+  box-shadow:
+    0 1px 3px #2026201a;
+  border-radius: 6px;
+  padding: clamp(2px, 0.4cqw, 4px) clamp(4px, 0.9cqw, 8px)
+    clamp(2px, 0.4cqw, 4px) clamp(2px, 0.4cqw, 4px);
+  font-family: inherit;
+  font-size: clamp(8.5px, 1.42cqw, 12px);
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    box-shadow 0.15s;
+}
+.world-marker::before {
+  content: '';
+  position: absolute;
+  bottom: 95%;
+  left: 0;
+  right: 0;
+  height: 8.5cqw;
+}
+.world-marker:hover,
+.world-marker:focus-visible {
+  z-index: 2;
+  background: #fff;
+  box-shadow:
+    0 0 0 2px var(--rt-focus-ring),
+    0 4px 9px #44745b36;
+  outline: none;
+}
+.world-marker[aria-disabled='true'] {
+  cursor: progress;
+}
+.world-marker[aria-pressed='true'] {
+  box-shadow:
+    0 0 0 1.5px var(--rt-selected-indicator),
+    0 2px 4px #6b8c712e;
+}
+.world-marker-icon {
+  display: grid;
+  place-items: center;
+  width: clamp(12px, 2.25cqw, 18px);
+  height: clamp(12px, 2.25cqw, 18px);
+  border-radius: 50%;
+  background: var(--marker-bg);
+  color: var(--marker-color);
+}
+.world-marker-icon svg {
+  width: 65%;
+  height: 65%;
+}
+.marker-attendance {
+  --marker-color: #40715a;
+  --marker-bg: #dcebd3;
+}
+.marker-material {
+  --marker-color: #ad693b;
+  --marker-bg: #fbe6c9;
+}
+.marker-exam {
+  --marker-color: #5e6c98;
+  --marker-bg: #e0e7f2;
+}
+.world-marker.completed {
+  --marker-color: #fff;
+  --marker-bg: var(--rt-success-text);
+}
+.world-destination {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: clamp(15px, 2.4vw, 24px);
+  background: #fff;
+  border-top: 1px solid var(--rt-divider);
+  border-color: var(--border);
+}
+.world-station-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: var(--primary);
+  background: transparent;
+  flex: none;
+}
+.world-selection {
+  flex: 1 1 185px;
+}
+.world-position {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--rt-text-muted);
+}
+.world-selection strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.3;
+  margin: 3px 0;
+}
+.world-selection p {
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.45;
+  color: var(--rt-text-muted);
+}
+.world-action {
+  border-radius: 8px;
+  border: 1px solid var(--rt-hotspot-border);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: center;
+  padding: 11px 14px;
+  background: var(--rt-hotspot-bg);
+  cursor: pointer;
+  color: var(--rt-hotspot-text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+}
+.world-action:hover {
+  background: var(--rt-hotspot-hover);
+}
+.world-action:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.world-action:focus-visible {
+  outline: 3px solid var(--rt-focus-ring);
+  outline-offset: 3px;
+}
+.world-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+@media (max-width: 520px) {
+  .world-destination {
+    gap: 9px;
+    border-color: var(--border);
+  }
+  .world-station-icon {
+    width: 37px;
+    height: 37px;
+    background: transparent;
+    color: var(--primary);
+  }
+  .world-selection {
+    flex-basis: 65%;
+  }
+  .world-action {
+    width: 100%;
+    margin-top: 4px;
+    border-radius: 8px;
+    background: var(--rt-hotspot-bg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-marker,
+  .world-avatar.walking svg {
+    animation: none;
+    transition: none;
+  }
+}
+
+@media (max-width: 760px), (max-width: 960px) and (max-height: 520px) and (pointer: coarse) {
+  .world-action { min-height: 46px; border-radius: 8px; background: var(--rt-hotspot-bg); }
+  .world-marker::before { content: ''; position: absolute; inset: -7px; }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "io.schoola · Homeschooling",
+  "short_name": "io.schoola",
+  "description": "Kelas interaktif untuk murid, guru, dan mitra homeschooling.",
+  "lang": "id",
+  "start_url": "/mobile",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf9f6",
+  "theme_color": "#fbf9f6",
+  "icons": [
+    {
+      "src": "/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

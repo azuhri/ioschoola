@@ -1,0 +1,129 @@
+.cl-room-stage {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1.63;
+  min-height: 260px;
+  max-height: 650px;
+  container-type: inline-size;
+  background: #eaece4;
+  border-radius: 0;
+}
+.cl-room-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  outline: 0;
+  touch-action: manipulation;
+  cursor: crosshair;
+}
+.cl-room-canvas:focus-visible {
+  outline: 3px solid var(--rt-focus-ring);
+  outline-offset: -4px;
+  border-radius: inherit;
+}
+.cl-room-preview .cl-room-canvas {
+  pointer-events: none;
+  cursor: default;
+}
+.cl-room-tools {
+  position: absolute;
+  inset: auto 11px 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+.cl-move-hint {
+  color: var(--foreground);
+  font: 600 12px/1.2 var(--ui, sans-serif);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px;
+  border-radius: 6px;
+  background: #fffffff0;
+  box-shadow: none;
+  border: 1px solid var(--border);
+}
+.cl-hint-small {
+  display: none;
+}
+.cl-scene-zoom {
+  display: flex;
+  pointer-events: auto;
+  overflow: hidden;
+  border: 1px solid var(--rt-divider);
+  border-radius: 8px;
+  background: white;
+  box-shadow: none;
+  border-color: var(--border);
+  color: var(--foreground);
+}
+.cl-scene-zoom button {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 34px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: var(--rt-action-bg);
+  cursor: pointer;
+}
+.cl-scene-zoom button + button {
+  border-left: 1px solid var(--rt-divider);
+}
+.cl-scene-zoom button:hover:enabled {
+  background: var(--rt-surface-muted);
+}
+.cl-scene-zoom button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.cl-scene-zoom button:focus-visible {
+  outline: 2px solid var(--rt-focus-ring);
+  outline-offset: -3px;
+}
+.cl-avatar-portrait {
+  display: inline-block;
+  border-radius: 50%;
+  vertical-align: middle;
+  flex: none;
+}
+@container (max-width:480px) {
+  .cl-hint-full {
+    display: none;
+  }
+  .cl-hint-small {
+    display: inline;
+  }
+  .cl-room-tools {
+    inset: auto 7px 7px;
+  }
+  .cl-move-hint {
+    font-size: 12px;
+  }
+  .cl-scene-zoom button {
+    width: 34px;
+    height: 33px;
+  }
+}
+@media (max-width: 640px) {
+  .cl-room-stage {
+    min-height: 235px;
+    aspect-ratio: 1.48;
+    background: #eaece4;
+    border-radius: 0;
+  }
+  .cl-room-preview {
+    min-height: 210px;
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "io.schoola",
+  "version": "0.8.0",
+  "private": true,
+  "type": "module",
+  "description": "io.schoola \u00b7 Kelas virtual interaktif untuk homeschooling",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build && node scripts/standalone.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:room": "node --test server/*.test.mjs",
+    "assets:glb": "node scripts/export-3d-assets.mjs",
+    "build:worker": "npm run build && node scripts/build-worker.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "1.2.3",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "gsap": "3.15.1",
+    "lenis": "1.3.30",
+    "lucide-react": "0.468.0",
+    "motion": "12.43.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "tailwind-merge": "3.3.1",
+    "three": "0.179.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.179.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.1",
+    "esbuild": "0.27.7"
+  }
+}
